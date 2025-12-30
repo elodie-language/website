@@ -1,0 +1,34 @@
+.card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-6);
+  overflow: hidden;
+}
+
+/* Accent colors */
+.accent-gold {
+  --accent-color: var(--color-gold);
+}
+
+.accent-cyan {
+  --accent-color: var(--color-cyan);
+}
+
+.accent-plum {
+  --accent-color: var(--color-plum);
+}
+
+.accent-red {
+  --accent-color: var(--color-red);
+}
+
+/* Accent positions */
+.accent-top {
+  border-top: 3px solid var(--accent-color);
+}
+
+.accent-left {
+  border-left: 3px solid var(--accent-color);
+}

@@ -45,7 +45,7 @@ a:hover {
 code {
   font-family: var(--font-family-mono);
   font-size: 0.9em;
-  background: rgba(14, 7, 90, 0.05);
+  background: var(--color-surface);
   padding: 0.2em 0.4em;
   border-radius: var(--radius-sm);
 }

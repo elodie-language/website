@@ -10,6 +10,6 @@ body {
 }
 
 ::selection {
-  background-color: var(--color-peach);
-  color: var(--color-ink);
+  background-color: var(--color-primary);
+  color: var(--color-text-heading);
 }
